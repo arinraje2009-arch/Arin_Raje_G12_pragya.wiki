@@ -23,7 +23,7 @@
 | Reflection on Three-Pass Method Completed | ⬜ Pending |  |
 | Final Review & Submission Completed | ⬜ Pending |  |
 
-#Status Key
+# Status Key
 * ⬜ Pending
 * 🟨 In Progress
 * ✅ Completed
