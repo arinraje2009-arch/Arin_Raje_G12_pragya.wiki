@@ -1,7 +1,5 @@
 # Research Progress Tracker
 
-# Research Progress Tracker
-
 | Task / Milestone | Status | Date Completed |
 |---|---|---|
 | First Pass Reading Completed | ✅ Completed | 8/5/26 |
