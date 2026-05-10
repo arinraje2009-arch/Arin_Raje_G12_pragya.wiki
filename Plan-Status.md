@@ -4,9 +4,8 @@
 
 | Task / Milestone | Status | Date Completed |
 |---|---|---|
-| First Pass Reading Completed | ⬜ Pending |  |
-| Introduction & Preface Notes Completed | ⬜ Pending |  |
-| Chapters 1–2 Notes Completed | ⬜ Pending |  |
+| First Pass Reading Completed | ✅ Completed | 8/5/26 |
+| Chapters 1–2 Notes Completed | ✅ Completed | 9/5/26 |
 | Chapters 3–4 Notes Completed | ⬜ Pending |  |
 | Chapters 5–6 Notes Completed | ⬜ Pending |  |
 | Chapter 7 & Conclusion Notes Completed | ⬜ Pending |  |
@@ -25,3 +24,8 @@
 | Final Synthesis Essay Completed | ⬜ Pending |  |
 | Reflection on Three-Pass Method Completed | ⬜ Pending |  |
 | Final Review & Submission Completed | ⬜ Pending |  |
+
+#Status Key
+* ⬜ Pending
+* 🟨 In Progress
+* ✅ Completed
