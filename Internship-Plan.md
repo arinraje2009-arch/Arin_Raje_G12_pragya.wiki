@@ -48,6 +48,7 @@ Including:
 * Conclusion
 
 3. Research Notes
+
 Research Notes on key concepts, critiques, etc.
 
 4. Reflection on the Three-Pass Method
