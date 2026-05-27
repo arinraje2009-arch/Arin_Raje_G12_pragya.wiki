@@ -51,5 +51,5 @@
 * As time passed, I had a more realistic perspective about the information in the book. 
 * I determined that although some of the theories had solid scientific backing, others had more of a speculative basis.
 
-##Influences of Critical Thinking and Comprehension
-* The method has enhanced both comprehension and critical thinking. I learned how to analyze information more thoroughly based on evidence, improving * my ability to differentiate between what is true data versus how something may be interpreted (in other words). This process resulted in a more * refined scientific analysis as opposed to just reading.
+# Influences of Critical Thinking and Comprehension
+The method has enhanced both comprehension and critical thinking. I learned how to analyze information more thoroughly based on evidence, improving my ability to differentiate between what is true data versus how something may be interpreted (in other words). This process resulted in a more refined scientific analysis as opposed to just reading.
