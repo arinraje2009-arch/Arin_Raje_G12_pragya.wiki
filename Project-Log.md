@@ -9,7 +9,6 @@
   * genetic determinism
   * environmental influence
   * cell behavior
-* Created initial research notebook
 
 ---
 
@@ -57,7 +56,6 @@
   * receptor proteins
   * signal transduction
   * membrane communication
-* Made diagrams of cell membrane structure and signaling pathways
 
 ---
 
@@ -90,7 +88,6 @@
   * immunity
   * inflammation
   * healing
-* Created notes on growth vs protection states
 
 ---
 
@@ -111,7 +108,6 @@
 * Began third-pass critical review
 * Compared Lipton’s epigenetics claims with mainstream biology
 * Identified areas where the book may overstate scientific evidence
-* Created “Supported vs Speculative” comparison notes
 
 ---
 
