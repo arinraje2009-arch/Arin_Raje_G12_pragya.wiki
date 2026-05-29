@@ -20,7 +20,7 @@
 | Concept Spotlight Research Completed | ✅ Completed | 19/5/26 |
 | Final Presentation Completed | ✅ Completed | 21/5/26 |
 | Final Synthesis Essay Completed | ✅ Completed | 22/5/26 |
-| Reflection on Three-Pass Method Completed | ⬜✅ Completed | 23/5/26 |
+| Reflection on Three-Pass Method Completed | ✅ Completed | 23/5/26 |
 | Final Review & Submission Completed | ✅ Completed | 25/5/26 |
 
 # Status Key
